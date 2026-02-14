@@ -1,0 +1,4 @@
+/Users/burble/Desktop/C#/week2/lesson2/HomeTask2/obj/Debug/net10.0/HomeTask2.GeneratedMSBuildEditorConfig.editorconfig
+/Users/burble/Desktop/C#/week2/lesson2/HomeTask2/obj/Debug/net10.0/HomeTask2.AssemblyInfoInputs.cache
+/Users/burble/Desktop/C#/week2/lesson2/HomeTask2/obj/Debug/net10.0/HomeTask2.AssemblyInfo.cs
+/Users/burble/Desktop/C#/week2/lesson2/HomeTask2/obj/Debug/net10.0/HomeTask2.csproj.CoreCompileInputs.cache
